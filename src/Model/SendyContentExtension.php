@@ -2,8 +2,8 @@
 
 namespace Syntro\SilverStripeSendy\Model;
 
+use DNADesign\Elemental\Extensions\TopPageElementExtension;
 use DNADesign\Elemental\Models\BaseElement;
-use DNADesign\Elemental\TopPage\DataExtension;
 use Model\Elements\SendyContent;
 use SilverStripe\Core\ClassInfo;
 
@@ -13,7 +13,7 @@ use SilverStripe\Core\ClassInfo;
  * @author Patrick Côté
  */
 
-class SendyContentExtension extends DataExtension
+class SendyContentExtension extends TopPageElementExtension
 {
     /**
      * Holder template for newsletter elements
