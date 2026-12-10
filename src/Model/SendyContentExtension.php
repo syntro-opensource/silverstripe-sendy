@@ -2,7 +2,7 @@
 
 namespace Syntro\SilverStripeSendy\Model;
 
-use DNADesign\Elemental\Extensions\TopPageElementExtension;
+use DNADesign\Elemental\Extensions\TopPageSiteTreeExtension;
 use DNADesign\Elemental\Models\BaseElement;
 use Model\Elements\SendyContent;
 use SilverStripe\Core\ClassInfo;
@@ -13,7 +13,7 @@ use SilverStripe\Core\ClassInfo;
  * @author Patrick Côté
  */
 
-class SendyContentExtension extends TopPageElementExtension
+class SendyContentExtension extends TopPageSiteTreeExtension
 {
     /**
      * Holder template for newsletter elements
@@ -32,18 +32,18 @@ class SendyContentExtension extends TopPageElementExtension
      * @param string $suffix    Suffix from the hooked function
      * @return void
      */
-    public function updateRenderTemplates(&$templates, $suffix)
-    {
-        $owner = $this->getOwner();
-        if ($owner->getPage()->Style) {
-            foreach ($templates as $class => $styles) {
-                $tmp = [];
-                foreach ($styles as $style) {
-                    $tmp[] = $style . '_' . $owner->getPage()->Style;
-                    $tmp[] = $style;
-                }
-                $templates[$class] = $tmp;
-            }
-        }
-    }
+    // public function updateRenderTemplates(&$templates, $suffix)
+    // {
+    //     $owner = $this->getOwner();
+    //     if ($owner->getPage()->Style) {
+    //         foreach ($templates as $class => $styles) {
+    //             $tmp = [];
+    //             foreach ($styles as $style) {
+    //                 $tmp[] = $style . '_' . $owner->getPage()->Style;
+    //                 $tmp[] = $style;
+    //             }
+    //             $templates[$class] = $tmp;
+    //         }
+    //     }
+    // }
 }
