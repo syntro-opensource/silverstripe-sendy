@@ -47,7 +47,7 @@ class SendyCampaign extends DataObject
         'FromEmail' => 'Varchar',
         'ReplyToEmail' => 'Varchar',
         'Subject' => 'Varchar',
-        'IsTransferred' => 'Varchar',
+        'IsTransferred' => 'Boolean',
         'Style' => 'Varchar'
     ];
 
