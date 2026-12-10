@@ -32,18 +32,18 @@ class SendyContentExtension extends TopPageSiteTreeExtension
      * @param string $suffix    Suffix from the hooked function
      * @return void
      */
-    // public function updateRenderTemplates(&$templates, $suffix)
-    // {
-    //     $owner = $this->getOwner();
-    //     if ($owner->getPage()->Style) {
-    //         foreach ($templates as $class => $styles) {
-    //             $tmp = [];
-    //             foreach ($styles as $style) {
-    //                 $tmp[] = $style . '_' . $owner->getPage()->Style;
-    //                 $tmp[] = $style;
-    //             }
-    //             $templates[$class] = $tmp;
-    //         }
-    //     }
-    // }
+    public function updateRenderTemplates(&$templates, $suffix)
+    {
+        $owner = $this->getOwner();
+        if ($owner->getPage()->Style) {
+            foreach ($templates as $class => $styles) {
+                $tmp = [];
+                foreach ($styles as $style) {
+                    $tmp[] = $style . '_' . $owner->getPage()->Style;
+                    $tmp[] = $style;
+                }
+                $templates[$class] = $tmp;
+            }
+        }
+    }
 }
