@@ -35,6 +35,7 @@ class SendyContentExtension extends TopPageSiteTreeExtension
     public function updateRenderTemplates(&$templates, $suffix)
     {
         $owner = $this->getOwner();
+        /** @phpstan-ignore method.notFound */
         if ($owner->getPage()->Style) {
             foreach ($templates as $class => $styles) {
                 $tmp = [];
