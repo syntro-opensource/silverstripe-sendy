@@ -40,6 +40,7 @@ class SendyContentExtension extends TopPageSiteTreeExtension
             foreach ($templates as $class => $styles) {
                 $tmp = [];
                 foreach ($styles as $style) {
+                    /** @phpstan-ignore method.notFound */
                     $tmp[] = $style . '_' . $owner->getPage()->Style;
                     $tmp[] = $style;
                 }
