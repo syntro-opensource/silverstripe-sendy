@@ -78,7 +78,6 @@ class SendyCampaign extends DataObject
      * @config
      * @var array
      */
-    /** @phpstan-ignore configurationProperty.invalid */
     private static $default_sort = [
         'IsTransferred' => 'ASC',
         'Created' => 'DESC'
