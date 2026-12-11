@@ -78,10 +78,7 @@ class SendyCampaign extends DataObject
      * @config
      * @var array
      */
-    private static $default_sort = [
-        'IsTransferred' => 'ASC',
-        'Created' => 'DESC'
-    ];
+    private static $default_sort = 'IsTransferred ASC, Created DESC';
 
     /**
      * Holds styles (format: <template name> => <human name>)
