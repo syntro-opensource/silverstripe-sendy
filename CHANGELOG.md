@@ -8,6 +8,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 
+<a name="6.0.0"></a>
+## [6.0.0] - 2026-12-11
+
+### 🔧 Changed
+- Add SS 6 support ([#15](https://github.com/syntro-opensource/silverstripe-sendy/issues/15))
+
+
 <a name="1.1.0"></a>
 ## [1.1.0] - 2023-06-28
 ### 🍰 Added
@@ -72,7 +79,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - doc states the fact that `Title` != `Subject`
 
 
-[Unreleased]: https://github.com/syntro-opensource/silverstripe-sendy/compare/1.1.0...HEAD
+[Unreleased]: https://github.com/syntro-opensource/silverstripe-sendy/compare/6.0.0...HEAD
+[6.0.0]: https://github.com/syntro-opensource/silverstripe-sendy/compare/1.1.0...6.0.0
 [1.1.0]: https://github.com/syntro-opensource/silverstripe-sendy/compare/1.0.5...1.1.0
 [1.0.5]: https://github.com/syntro-opensource/silverstripe-sendy/compare/1.0.4...1.0.5
 [1.0.4]: https://github.com/syntro-opensource/silverstripe-sendy/compare/1.0.3...1.0.4
