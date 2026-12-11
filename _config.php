@@ -1,6 +1,6 @@
 <?php
 
-use SilverStripe\Forms\HTMLEditor\TinyMCEConfig;
+use SilverStripe\TinyMCE\TinyMCEConfig;
 use SilverStripe\Core\Manifest\ModuleLoader;
 
 // call_user_func(function () {
@@ -16,7 +16,7 @@ use SilverStripe\Core\Manifest\ModuleLoader;
 //         ]);
 // });
 
-$module = ModuleLoader::inst()->getManifest()->getModule('silverstripe/admin');
+$module = ModuleLoader::inst()->getManifest()->getModule('silverstripe/htmleditor-tinymce');
 /** @var TinyMCEConfig $editorConfig */
 $editorConfig = TinyMCEConfig::get('newsletter');
 $editorConfig

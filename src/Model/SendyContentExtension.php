@@ -2,8 +2,8 @@
 
 namespace Syntro\SilverStripeSendy\Model;
 
+use DNADesign\Elemental\Extensions\TopPageSiteTreeExtension;
 use DNADesign\Elemental\Models\BaseElement;
-use DNADesign\Elemental\TopPage\DataExtension;
 use Model\Elements\SendyContent;
 use SilverStripe\Core\ClassInfo;
 
@@ -13,7 +13,7 @@ use SilverStripe\Core\ClassInfo;
  * @author Patrick Côté
  */
 
-class SendyContentExtension extends DataExtension
+class SendyContentExtension extends TopPageSiteTreeExtension
 {
     /**
      * Holder template for newsletter elements
@@ -35,10 +35,12 @@ class SendyContentExtension extends DataExtension
     public function updateRenderTemplates(&$templates, $suffix)
     {
         $owner = $this->getOwner();
+        /** @phpstan-ignore method.notFound */
         if ($owner->getPage()->Style) {
             foreach ($templates as $class => $styles) {
                 $tmp = [];
                 foreach ($styles as $style) {
+                    /** @phpstan-ignore method.notFound */
                     $tmp[] = $style . '_' . $owner->getPage()->Style;
                     $tmp[] = $style;
                 }

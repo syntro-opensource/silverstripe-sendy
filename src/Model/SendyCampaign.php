@@ -1,6 +1,7 @@
 <?php
 namespace Syntro\SilverStripeSendy\Model;
 
+use SilverStripe\Core\Validation\ValidationResult;
 use SilverStripe\Forms\EmailField;
 use SilverStripe\Forms\TextField;
 use SilverStripe\Forms\LiteralField;
@@ -8,7 +9,6 @@ use SilverStripe\Forms\FieldList;
 use SilverStripe\Security\Permission;
 use SilverStripe\Security\Member;
 use SilverStripe\ORM\DataObject;
-use SilverStripe\ORM\ValidationResult;
 use SilverStripe\ORM\FieldType\DBHTMLText;
 use SilverStripe\View\SSViewer;
 use SilverStripe\Security\PermissionProvider;
@@ -47,7 +47,7 @@ class SendyCampaign extends DataObject
         'FromEmail' => 'Varchar',
         'ReplyToEmail' => 'Varchar',
         'Subject' => 'Varchar',
-        'IsTransferred' => 'Varchar',
+        'IsTransferred' => 'Boolean',
         'Style' => 'Varchar'
     ];
 
@@ -76,12 +76,9 @@ class SendyCampaign extends DataObject
     /**
      * Default sort ordering
      * @config
-     * @var array
+     * @var string
      */
-    private static $default_sort = [
-        'IsTransferred' => 'ASC',
-        'Created' => 'DESC'
-    ];
+    private static $default_sort = 'IsTransferred ASC, Created DESC';
 
     /**
      * Holds styles (format: <template name> => <human name>)
@@ -253,7 +250,7 @@ class SendyCampaign extends DataObject
      *
      * @return ValidationResult
      */
-    public function validate()
+    public function validate(): ValidationResult
     {
         $result = parent::validate();
         if (!$this->Title) {
